@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Delivery.Api/Delivery.Api.csproj" />
+  <Project Path="Delivery.Application/Delivery.Application.csproj" />
+  <Project Path="Delivery.Domain/Delivery.Domain.csproj" />
+  <Project Path="Delivery.Dtos/Delivery.Dtos.csproj" />
+  <Project Path="Delivery.Identity/Delivery.Identity.csproj" />
+  <Project Path="Delivery.Infrastructure/Delivery.Infrastructure.csproj" />
+</Solution>

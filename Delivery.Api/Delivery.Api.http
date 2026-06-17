@@ -1,0 +1,9 @@
+@Delivery.Api_HostAddress = https://localhost:7270
+
+GET {{Delivery.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+
+
